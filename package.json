@@ -32,9 +32,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@redocly/cli": "^2.78.0",
-    "eslint": "^10.14.0",
-    "globals": "^17.14.0",
+    "@redocly/cli": "^2.87.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "supertest": "^7.3.2"
   }
